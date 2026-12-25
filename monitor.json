@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24 21:46 UTC",
+ "aggiornato": "2026-12-25 21:47 UTC",
  "ultimo_prezzo": "2026-12-23",
  "strumenti_senza_dati": [],
  "storico_ricostruito": {
@@ -40,71 +40,71 @@
  },
  "bonds": {
   "IT0005735094": {
-   "vol": 0.7815,
+   "vol": 0.7788,
    "rho_az": null
   },
   "IT0005388167": {
-   "vol": 0.8292,
+   "vol": 0.8265,
    "rho_az": null
   },
   "IT0005532723": {
-   "vol": 1.1883,
+   "vol": 1.1856,
    "rho_az": null
   },
   "IT0001278511": {
-   "vol": 2.6373,
+   "vol": 2.6346,
    "rho_az": null
   },
   "IT0005521981": {
-   "vol": 1.2271,
+   "vol": 1.2244,
    "rho_az": null
   },
   "IT0005733636": {
-   "vol": 4.6872,
+   "vol": 4.6845,
    "rho_az": null
   },
   "IT0005024234": {
-   "vol": 2.9659,
+   "vol": 2.9632,
    "rho_az": null
   },
   "IT0005542359": {
-   "vol": 4.3756,
+   "vol": 4.3729,
    "rho_az": null
   },
   "IT0005542797": {
-   "vol": 3.2432,
+   "vol": 3.2405,
    "rho_az": null
   },
   "IT0005508590": {
-   "vol": 7.0821,
+   "vol": 7.0794,
    "rho_az": null
   },
   "IE000Q2EQ5K8": {
-   "vol": 1.4593,
+   "vol": 1.4572,
    "rho_az": null
   },
   "IE000JHMFVN7": {
-   "vol": 1.4535,
+   "vol": 1.4515,
    "rho_az": null
   },
   "IE000ZOI8OK5": {
-   "vol": 0.7405,
+   "vol": 0.7385,
    "rho_az": 0.3
   },
   "IE0008UEVOE0": {
-   "vol": 1.9047,
+   "vol": 1.9021,
    "rho_az": 0.3
   },
   "IE000264WWY0": {
-   "vol": 1.9047,
+   "vol": 1.9021,
    "rho_az": 0.3
   },
   "IE000LX17BP9": {
-   "vol": 4.1981,
+   "vol": 4.1952,
    "rho_az": 0.3
   },
   "IE000Y2BJVK9": {
-   "vol": 4.1981,
+   "vol": 4.1952,
    "rho_az": 0.3
   }
  },
@@ -870,8 +870,8 @@
  },
  "portafogli": {
   "P1": {
-   "data_calcolo": "2026-12-24",
-   "var_ieri": 1.32,
+   "data_calcolo": "2026-12-25",
+   "var_ieri": 1.31,
    "nome": "Liquidità Plus",
    "fascia": 0,
    "limite": 5.8,
@@ -887,7 +887,7 @@
    }
   },
   "P2": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 4.4,
    "nome": "Prudente Anti-inflazione",
    "fascia": 0,
@@ -907,7 +907,7 @@
    }
   },
   "P3": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 6.91,
    "nome": "Rendita Prudente",
    "fascia": 1,
@@ -927,7 +927,7 @@
    }
   },
   "P4": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 10.1,
    "nome": "Bilanciato Prudente",
    "fascia": 1,
@@ -948,7 +948,7 @@
    }
   },
   "P5": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 11.15,
    "nome": "ESG Prudente",
    "fascia": 1,
@@ -971,7 +971,7 @@
    }
   },
   "P6": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 16.46,
    "nome": "Bilanciato Crescita",
    "fascia": 2,
@@ -992,7 +992,7 @@
    }
   },
   "P7": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 15.1,
    "nome": "Rendita Dinamica",
    "fascia": 2,
@@ -1013,7 +1013,7 @@
    }
   },
   "P8": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 20.74,
    "nome": "ESG Crescita",
    "fascia": 2,
@@ -1034,7 +1034,7 @@
    }
   },
   "P9": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 24.26,
    "nome": "Crescita Globale",
    "fascia": 3,
@@ -1056,7 +1056,7 @@
    }
   },
   "P10": {
-   "data_calcolo": "2026-12-24",
+   "data_calcolo": "2026-12-25",
    "var_ieri": 25.21,
    "nome": "Crescita Dinamica",
    "fascia": 3,
